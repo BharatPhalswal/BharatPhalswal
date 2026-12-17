@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Bharat Phalswal — Student and Developer</title>
+  <desc id="desc">A midnight navy developer banner with electric blue and violet gradient accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1b"/>
+      <stop offset="0.58" stop-color="#111a34"/>
+      <stop offset="1" stop-color="#17112e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#635bff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#635bff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9bb5ff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glow)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <circle cx="1020" cy="160" r="170" fill="none" stroke="#7c8dff" stroke-opacity=".16" stroke-width="1.5"/>
+  <circle cx="1020" cy="160" r="125" fill="none" stroke="#7c8dff" stroke-opacity=".16" stroke-width="1.5"/>
+  <circle cx="1020" cy="160" r="80" fill="none" stroke="#7c8dff" stroke-opacity=".16" stroke-width="1.5"/>
+  <path d="M880 75l-26 26 26 26M914 75l26 26-26 26" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+  <text x="88" y="105" fill="#91a7ff" font-family="monospace" font-size="16" letter-spacing="4">HELLO, WORLD — I'M</text>
+  <text x="84" y="178" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Bharat Phalswal</text>
+  <rect x="88" y="205" width="78" height="4" rx="2" fill="url(#accent)"/>
+  <text x="88" y="250" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="24">Computer Science Student  •  Developer</text>
+  <text x="88" y="288" fill="#94a3b8" font-family="monospace" font-size="16">PYTHON  /  WEB DEVELOPMENT  /  AI</text>
+  <circle cx="1090" cy="76" r="5" fill="#93c5fd"/>
+  <circle cx="1132" cy="112" r="4" fill="#c4b5fd"/>
+  <circle cx="1070" cy="255" r="4" fill="#93c5fd"/>
+</svg>
